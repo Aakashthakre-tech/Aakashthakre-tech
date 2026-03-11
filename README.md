@@ -7,7 +7,7 @@ Here are some ideas to get you started:
 
 - 🔭 I’m c<h1 align="center">Hi 👋, I'm Aakash Sambhaji Thakare</h1>
 <h3 align="center">🎓 AIML Student 💻 Passionate about Machine Learning & Data Science 🚀 Currently learning Deep Learning and GenAI</h3>
-
+<img src="https://cdn.vectorstock.com/i/preview-1x/38/32/machine-learning-colorful-round-line-vector-19253832.jpg" alt="">
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=aakashthakre-tech&label=Profile%20views&color=0e75b6&style=flat" alt="aakashthakre-tech" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=aakashthakre-tech" alt="aakashthakre-tech" /></a> </p>
@@ -16,9 +16,9 @@ Here are some ideas to get you started:
 
 - 🌱 I’m currently learning **Deep Learning, Generative AI, Advanced Machine Learning Algorithms**
 
-- 👯 I’m looking to collaborate on [AI / Machine Learning Projects](https://github.com/Aakashthakre-tech)
+- 👯 I’m looking to collaborate on [AI / Machine Learning Projects] (https://github.com/Aakashthakre-tech)
 
-- 👨‍💻 All of my projects are available at [https://github.com/Aakashthakre-tech](https://github.com/Aakashthakre-tech)
+- 👨‍💻 All of my projects are available at [https://github.com/Aakashthakre-tech] (https://github.com/Aakashthakre-tech)
 
 - 💬 Ask me about **Machine Learning, Python for Data Science, Data Analysis**
 
@@ -38,12 +38,5 @@ Here are some ideas to get you started:
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=aakashthakre-tech&show_icons=true&locale=en" alt="aakashthakre-tech" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=aakashthakre-tech&" alt="aakashthakre-tech" /></p>
-urrently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+
 
